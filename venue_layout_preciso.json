@@ -1,0 +1,240 @@
+{
+  "venue": {
+    "width_px": 2047,
+    "height_px": 1445,
+    "elements": [
+      {
+        "type": "stage",
+        "name": "Tarima",
+        "x": 90,
+        "y": 90,
+        "width_px": 350,
+        "height_px": 600
+      },
+      {
+        "type": "dance_floor",
+        "name": "Pista de baile",
+        "x": 470,
+        "y": 90,
+        "width_px": 650,
+        "height_px": 600
+      },
+      {
+        "type": "bar",
+        "name": "Bar",
+        "x": 90,
+        "y": 730,
+        "width_px": 350,
+        "height_px": 150
+      },
+      {
+        "type": "table",
+        "id": "Novios",
+        "shape": "oval",
+        "seats": 18,
+        "x": 1835,
+        "y": 160,
+        "width_px": 280,
+        "height_px": 140
+      },
+      {
+        "type": "table",
+        "id": 2,
+        "shape": "round",
+        "seats": 10,
+        "x": 1600,
+        "y": 160,
+        "diameter_px": 140
+      },
+      {
+        "type": "table",
+        "id": 3,
+        "shape": "square",
+        "seats": 10,
+        "x": 1440,
+        "y": 160,
+        "size_px": 140
+      },
+      {
+        "type": "table",
+        "id": 4,
+        "shape": "round",
+        "seats": 10,
+        "x": 1280,
+        "y": 160,
+        "diameter_px": 140
+      },
+      {
+        "type": "table",
+        "id": 5,
+        "shape": "square",
+        "seats": 10,
+        "x": 1120,
+        "y": 160,
+        "size_px": 140
+      },
+      {
+        "type": "table",
+        "id": 6,
+        "shape": "square",
+        "seats": 10,
+        "x": 1120,
+        "y": 400,
+        "size_px": 140
+      },
+      {
+        "type": "table",
+        "id": 7,
+        "shape": "round",
+        "seats": 10,
+        "x": 1280,
+        "y": 400,
+        "diameter_px": 140
+      },
+      {
+        "type": "table",
+        "id": 8,
+        "shape": "square",
+        "seats": 10,
+        "x": 1440,
+        "y": 400,
+        "size_px": 140
+      },
+      {
+        "type": "table",
+        "id": 9,
+        "shape": "round",
+        "seats": 10,
+        "x": 1600,
+        "y": 400,
+        "diameter_px": 140
+      },
+      {
+        "type": "table",
+        "id": 10,
+        "shape": "square",
+        "seats": 10,
+        "x": 1440,
+        "y": 640,
+        "size_px": 140
+      },
+      {
+        "type": "table",
+        "id": 11,
+        "shape": "round",
+        "seats": 10,
+        "x": 1280,
+        "y": 640,
+        "diameter_px": 140
+      },
+      {
+        "type": "table",
+        "id": 12,
+        "shape": "square",
+        "seats": 10,
+        "x": 1120,
+        "y": 640,
+        "size_px": 140
+      },
+      {
+        "type": "table",
+        "id": 13,
+        "shape": "round",
+        "seats": 10,
+        "x": 960,
+        "y": 640,
+        "diameter_px": 140
+      },
+      {
+        "type": "table",
+        "id": 14,
+        "shape": "square",
+        "seats": 10,
+        "x": 960,
+        "y": 880,
+        "size_px": 140
+      },
+      {
+        "type": "table",
+        "id": 15,
+        "shape": "round",
+        "seats": 10,
+        "x": 1120,
+        "y": 880,
+        "diameter_px": 140
+      },
+      {
+        "type": "table",
+        "id": 16,
+        "shape": "square",
+        "seats": 10,
+        "x": 1280,
+        "y": 880,
+        "size_px": 140
+      },
+      {
+        "type": "table",
+        "id": 17,
+        "shape": "round",
+        "seats": 10,
+        "x": 1440,
+        "y": 880,
+        "diameter_px": 140
+      },
+      {
+        "type": "table",
+        "id": 18,
+        "shape": "square",
+        "seats": 10,
+        "x": 1600,
+        "y": 880,
+        "size_px": 140
+      },
+      {
+        "type": "table",
+        "id": 19,
+        "shape": "square",
+        "seats": 10,
+        "x": 1600,
+        "y": 1120,
+        "size_px": 140
+      },
+      {
+        "type": "table",
+        "id": 20,
+        "shape": "round",
+        "seats": 10,
+        "x": 1440,
+        "y": 1120,
+        "diameter_px": 140
+      },
+      {
+        "type": "table",
+        "id": 21,
+        "shape": "square",
+        "seats": 10,
+        "x": 1280,
+        "y": 1120,
+        "size_px": 140
+      },
+      {
+        "type": "table",
+        "id": 22,
+        "shape": "round",
+        "seats": 10,
+        "x": 1120,
+        "y": 1120,
+        "diameter_px": 140
+      },
+      {
+        "type": "table",
+        "id": 23,
+        "shape": "square",
+        "seats": 10,
+        "x": 960,
+        "y": 1120,
+        "size_px": 140
+      }
+    ]
+  }
+}
